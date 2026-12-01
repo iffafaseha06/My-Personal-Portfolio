@@ -17,7 +17,7 @@ if (!document.querySelector("body > .music-player")) {
         </summary>
 
         <iframe
-            src="https://open.spotify.com/embed/playlist/37i9dQZEVXddfJ6L77PM8l"
+         src="https://open.spotify.com/embed/playlist/37i9dQZF1E37pYeaMZGJG1?utm_source=generator&si=bd8d932b37b14d45"   
             width="100%"
             height="152"
             frameborder="0"
